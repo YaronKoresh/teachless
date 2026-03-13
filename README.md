@@ -1,4 +1,4 @@
-# teachless
+# teachless (discontinued, use [Definers](https://github.com/YaronKoresh/definers) directly)
 
 ![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -41,3 +41,4 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 ## Contributing & Issues
 
 Contributions are welcome! For bug reports and feature requests, please open an issue on the [Bug Tracker](https://github.com/YaronKoresh/teachless/issues).
+
